@@ -1,6 +1,6 @@
 # Using Auction App
 
-The home screen says **SiLaHap**. The app uses Indonesian labels, rupiah prices and timed listings. This guide uses the labels you’ll see on screen.
+The home screen says **SiLahap**. The app uses Indonesian labels, rupiah prices and timed listings. This guide uses the labels you’ll see on screen.
 
 ## Register and sign in
 

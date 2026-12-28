@@ -28,7 +28,7 @@ class _AdminHomePageState extends State<AdminHomePage> {
         child: Scaffold(
             appBar: AppBar(
               title: AppLargeText(
-                text: "SiLaHap",
+                text: "SiLahap",
                 size: 17,
                 color: Colors.white,
               ),

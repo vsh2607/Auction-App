@@ -2,15 +2,17 @@
 
 Auction App is a timed auction app for Indonesian-speaking bidders and administrators. An administrator lists a product with a photo, a starting price in rupiah and a closing time. Bidders can follow the countdown, raise the price and revisit products they bid on. When the auction ends, the administrator can review the highest offer from each bidder and contact a bidder on WhatsApp.
 
-The Flutter app displays **SiLaHap** on the home screen. Laravel handles accounts, product photos, bids and auction deadlines. Pusher Channels delivers live updates while the app is connected.
+The Flutter app displays **SiLahap** on the home screen. Laravel handles accounts, product photos, bids and auction deadlines. Pusher Channels delivers live updates while the app is connected.
 
 ## Download and install on Android
 
-[Download Auction App v0.0.1 for Android](https://github.com/vsh2607/Auction-App/releases/download/v0.0.1/Auction-App-v0.0.1.apk) · 22.3 MB
+[Download SiLahap v0.0.2 for Android](https://github.com/vsh2607/Auction-App/releases/download/v0.0.2/SiLahap-v0.0.2.apk) · 22.3 MB
+
+This preview fixes an Android startup crash. If you have v0.0.1 installed, open the new APK and choose **Update** when prompted. The launcher name is now **SiLahap**.
 
 This preview uses a debug signature for testing. Sign in to GitHub with an account that has access to this private repository.
 
-1. Open the download link on your Android phone. You can also open the [v0.0.1 release](https://github.com/vsh2607/Auction-App/releases/tag/v0.0.1) and select **Auction-App-v0.0.1.apk** under **Assets**.
+1. Open the download link on your Android phone. You can also open the [v0.0.2 release](https://github.com/vsh2607/Auction-App/releases/tag/v0.0.2) and select **SiLahap-v0.0.2.apk** under **Assets**.
 2. Open the downloaded APK from the browser notification or your **Downloads** folder.
 3. If Android asks for permission, tap **Settings** and enable **Allow from this source** for the browser or file manager that opened the APK. Go back to the installer. You can turn this permission off after installation. [Android installation help](https://support.google.com/android/answer/9457058?hl=en)
 4. Tap **Install**, then **Open**. On the login screen, tap **Register** to create a test account. Follow the [user guide](docs/usage.md) to sign in and place a bid.

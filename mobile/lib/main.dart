@@ -30,7 +30,7 @@ class MyApp extends StatelessWidget {
         BlocProvider(create: (context) => SplashScreenBloc()),
       ],
       child: MaterialApp(
-        title: 'Auction App',
+        title: 'SiLahap',
         debugShowCheckedModeBanner: false,
         initialRoute: splashScreenRoute,
         routes: {

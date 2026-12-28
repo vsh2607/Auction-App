@@ -26,7 +26,7 @@ class _UserHomePageState extends State<UserHomePage> {
         child: Scaffold(
           appBar: AppBar(
             title: AppLargeText(
-              text: "SiLaHap",
+              text: "SiLahap",
               size: 17,
               color: Colors.white,
             ),

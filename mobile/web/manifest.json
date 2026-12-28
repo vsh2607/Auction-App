@@ -1,6 +1,6 @@
 {
-    "name": "Auction App",
-    "short_name": "Auction App",
+    "name": "SiLahap",
+    "short_name": "SiLahap",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
