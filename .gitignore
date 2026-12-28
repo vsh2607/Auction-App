@@ -1,0 +1,26 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+auth.json
+*.key
+*.pem
+*.p12
+*.jks
+*.keystore
+key.properties
+google-services.json
+GoogleService-Info.plist
+
+# Dependencies and generated output
+/backend/vendor/
+/backend/node_modules/
+/mobile/.dart_tool/
+/mobile/build/
+/mobile/android/local.properties
+/mobile/android/.gradle/
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
